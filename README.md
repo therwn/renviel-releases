@@ -12,6 +12,8 @@ Use Codex, Claude Code, Cursor, OpenCode and other coding CLIs in one desktop ap
 
 <a href="https://renviel.com">Website</a> · <a href="https://github.com/therwn/renviel">Source code</a> · <a href="https://renviel.com/contact?type=bug">Report a problem</a>
 
+**License**<br>Renviel is open source under the <a href="LICENSE">Apache License 2.0</a>.<br>The name, logo and icon are <a href="TRADEMARKS.md">not covered by it</a>.
+
 <sub>By downloading you accept the <a href="https://renviel.com/terms">Terms of Use</a>. <a href="https://renviel.com/privacy">Privacy</a><br>Renviel is independent and not affiliated with any AI provider.</sub>
 
 </div>
