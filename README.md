@@ -2,7 +2,7 @@
 
 <picture><source media="(prefers-color-scheme: dark)" srcset=".github/icon-dark.png"><img src=".github/icon-light.png" width="72" alt=""></picture><br><picture><source media="(prefers-color-scheme: dark)" srcset=".github/name-dark.png"><img src=".github/name-light.png" width="180" alt="Renviel"></picture>
 
-Use Codex, Claude Code, Cursor, OpenCode and other coding CLIs in one desktop app.
+Use Codex, Claude Code, Grok Build, OpenCode and other coding CLIs in one desktop app.
 
 <a href="https://renviel.com/download/mac-arm"><picture><source media="(prefers-color-scheme: dark)" srcset=".github/mac-arm-dark.png"><img src=".github/mac-arm-light.png" width="240" alt="Download for macOS, Apple Silicon"></picture></a>
 <a href="https://renviel.com/download/mac-intel"><picture><source media="(prefers-color-scheme: dark)" srcset=".github/mac-intel-dark.png"><img src=".github/mac-intel-light.png" width="240" alt="Download for macOS, Intel"></picture></a>
